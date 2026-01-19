@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedFlix - Smart Pet Feeder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>🐾 FeedFlix</h1>
+                <p class="tagline">Smart Pet Feeding System</p>
+            </div>
+            <div class="connection-status">
+                <div class="status-indicator wifi-status" id="wifiStatus">
+                    <span class="status-icon">📶</span>
+                    <span class="status-text">WiFi</span>
+                </div>
+                <div class="status-indicator bluetooth-status" id="bluetoothStatus">
+                    <span class="status-icon">📱</span>
+                    <span class="status-text">Bluetooth</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Tank Status Section -->
+            <section class="tank-status-section">
+                <h2>Tank Status</h2>
+                <div class="tank-containers">
+                    <div class="tank-container">
+                        <div class="tank-header">
+                            <h3>Breakfast</h3>
+                            <div class="led-indicator led-green" id="breakfastLed"></div>
+                        </div>
+                        <div class="tank-level">
+                            <div class="tank-fill" style="height: 75%;"></div>
+                        </div>
+                        <p class="tank-percentage">75%</p>
+                    </div>
+                    <div class="tank-container">
+                        <div class="tank-header">
+                            <h3>Lunch</h3>
+                            <div class="led-indicator led-green" id="lunchLed"></div>
+                        </div>
+                        <div class="tank-level">
+                            <div class="tank-fill" style="height: 60%;"></div>
+                        </div>
+                        <p class="tank-percentage">60%</p>
+                    </div>
+                    <div class="tank-container">
+                        <div class="tank-header">
+                            <h3>Dinner</h3>
+                            <div class="led-indicator led-red" id="dinnerLed"></div>
+                        </div>
+                        <div class="tank-level">
+                            <div class="tank-fill tank-empty" style="height: 10%;"></div>
+                        </div>
+                        <p class="tank-percentage tank-warning">10% - Low!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Meal Schedule Section -->
+            <section class="schedule-section">
+                <h2>Meal Schedule</h2>
+                <div class="schedule-cards">
+                    <div class="schedule-card">
+                        <div class="meal-icon">🌅</div>
+                        <h3>Breakfast</h3>
+                        <div class="time-display">
+                            <span class="time-value">07:00</span>
+                            <span class="time-label">AM</span>
+                        </div>
+                        <button class="btn btn-secondary">Adjust Time</button>
+                    </div>
+                    <div class="schedule-card">
+                        <div class="meal-icon">☀️</div>
+                        <h3>Lunch</h3>
+                        <div class="time-display">
+                            <span class="time-value">12:30</span>
+                            <span class="time-label">PM</span>
+                        </div>
+                        <button class="btn btn-secondary">Adjust Time</button>
+                    </div>
+                    <div class="schedule-card">
+                        <div class="meal-icon">🌙</div>
+                        <h3>Dinner</h3>
+                        <div class="time-display">
+                            <span class="time-value">18:00</span>
+                            <span class="time-label">PM</span>
+                        </div>
+                        <button class="btn btn-secondary">Adjust Time</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Control Panel -->
+            <section class="control-section">
+                <h2>Manual Controls</h2>
+                <div class="control-panel">
+                    <button class="btn btn-primary btn-large">
+                        <span class="btn-icon">🍽️</span>
+                        <span>Feed Now</span>
+                    </button>
+                    <button class="btn btn-success btn-large">
+                        <span class="btn-icon">🔄</span>
+                        <span>Reset Tank</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Notification Section -->
+            <section class="notification-section">
+                <h2>Notifications</h2>
+                <div class="notification-card notification-warning">
+                    <div class="notification-icon">⚠️</div>
+                    <div class="notification-content">
+                        <h4>Tank Low Warning</h4>
+                        <p>Dinner container is running low (10% remaining). Please refill soon.</p>
+                    </div>
+                </div>
+                <div class="notification-card notification-info">
+                    <div class="notification-icon">✅</div>
+                    <div class="notification-content">
+                        <h4>Breakfast Fed</h4>
+                        <p>Your pet was fed at 07:00 AM successfully.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Connection Settings -->
+            <section class="settings-section">
+                <h2>Connection Settings</h2>
+                <div class="settings-grid">
+                    <div class="setting-card">
+                        <h3>WiFi Connection</h3>
+                        <div class="setting-controls">
+                            <input type="text" class="input-field" placeholder="WiFi Network Name" value="FeedFlix_Network">
+                            <input type="password" class="input-field" placeholder="Password">
+                            <button class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                    <div class="setting-card">
+                        <h3>Bluetooth Connection</h3>
+                        <div class="setting-controls">
+                            <button class="btn btn-primary">Scan Devices</button>
+                            <p class="setting-info">Pair with your device to control FeedFlix remotely</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 FeedFlix - Smart Pet Feeder System</p>
+        </footer>
+    </div>
+</body>
+</html>
